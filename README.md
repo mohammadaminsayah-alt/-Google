@@ -11,4 +11,4 @@ This project is a simple clone of the Google search homepage. It was created to 
 Just open the `index.html` file in your browser.
 
 ## Author
-Mohammadamin Sayyah (born 2009) – passionate about programming, web development, and accessibility-focused technology. Enthusiast of Microsoft and Apple.
+Mohammadamin Sayyah (born 2009) – passionate about programming, web development, and accessibility-focused technology. Enthusiast of Microsoft,Apple and sports.Amin188
